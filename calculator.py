@@ -1,0 +1,7 @@
+print("calculater")
+p=float(input("enter a number"))
+q=float(input("enter a number"))
+print("addition",p+q)
+print("substraction",p-q)
+print("multiplication",p*q)
+print("division",p/q)
